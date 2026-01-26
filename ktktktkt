@@ -1,0 +1,19 @@
+import random
+speack = input("Я (внучек): ")
+print("Бабушка: Привет, внучек!")
+counter = 0
+while True:
+    speack = input("Я (внучек): ")
+    if speack.lower() == "пока":
+        counter += 1  
+    else:
+        counter = 0  
+    if counter == 3:
+        print("Бабушка: Пока, внучек!")
+        break 
+        
+    if speack.isupper():  
+        n = random.randint(1930, 1950)
+        print(f"Бабушка: НЕТ, НИ РАЗУ С {n} ГОДА!")
+    else: 
+        print("Бабушка: АСЬ?! ГОВОРИ ГРОМЧЕ, ВНУЧЕК!")
